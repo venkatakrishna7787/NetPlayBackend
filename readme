@@ -1,0 +1,7 @@
+
+LOCAL SSh Setup:
+1. create a ssh key : CMD "ssh-keygen -t ed25519"
+2. Start SSH helper : CMD "eval "$(ssh-agent -s)""
+3. Add key to ssh helper : CMD "ssh-add -K ~/.ssh/id_ed25519"
+4. Copy the public key to clipboard : CMD "cat ~/.ssh/id_ed25519.pub"
+5. Add the public key to github account settings -> SSH and GPG keys -> New SSH key

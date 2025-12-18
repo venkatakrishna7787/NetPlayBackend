@@ -6,12 +6,17 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "dev": "dotenv -e ./env/.env.dev nodemon app.js",
+    "stage": "dotenv -e ./env/.env.stage nodemon app.js"
   },
   "type": "module",
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "dotenv-cli": "^11.0.0",
     "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
   }
 }
